@@ -7,10 +7,11 @@ building **Elo AI** in public.
 ## Featured work
 
 ### [iPhoneDrive](https://github.com/iwishtorise/iphonedrive) · experimental
-Source-only v1.1: mount a dedicated iPhone folder as a drive in Finder over
-Wi-Fi (NFSv4.0 over Apple's usbmux channel, macOS menu-bar app). Experimental
-release — no binaries, hardware end-to-end validation not yet executed.
-Licensed GPL-3.0-or-later.
+Source-only v1.1: mount a dedicated iPhone folder (`/iPhoneDrive` in Media)
+as a drive in Finder over Wi-Fi. A local NFSv4.0 server on loopback reaches
+the iPhone through stock AFC over Apple's Wi-Fi usbmux channel (macOS
+menu-bar app). 55 automated tests pass. Experimental release — no binaries,
+and end-to-end hardware validation not yet executed. Licensed GPL-3.0-or-later.
 
 ### [ClearClass AI](https://github.com/iwishtorise/clearclass-ai) · in development (Phase 1)
 Local hearing assistance for following classes: sound masking, PT-PT speech
@@ -35,22 +36,29 @@ hosted on GitHub Pages with privacy and terms pages.
 
 ## In development (private for now)
 
-- **Elo AI** — local AI assistant and agentic executor built around local
-  models, tool execution and explicit permission boundaries. Source stays
-  private while it develops; this profile documents the direction.
-- **Grab** — video downloader mobile app (React Native / Expo).
+- **Elo AI** — AI assistant in development. Gemini is the main reasoning
+  layer; a lightweight local component is specialized in tool selection
+  and execution, within explicit permission limits and designed for low
+  resource consumption. Source stays private while it develops, and
+  capabilities still being validated are not presented here as finished.
+- **Unlimited Video Downloader TTK** — video downloader mobile app
+  (React Native / Expo).
   [On Google Play](https://play.google.com/store/apps/details?id=com.elostudio.grabby)
 - **TaskyKiko** — private mobile productivity app in development.
 - **Instagram automation platform** — production system built on the official
   Meta API and Cloudflare Workers/D1 (webhooks, follower verification,
-  circuit breaker, privacy-compliant data deletion). Source not yet
+  circuit breaker, data deletion mechanisms). Source not yet
   published.
 
-## Skills demonstrated in these repositories
+## Technical Skills & Project Experience
 
-Python · TypeScript · Swift · Rust · C++ · Lua · PHP · SQL (SQLite/D1) ·
-Cloudflare Workers · Tauri · React Native · system-level macOS/iOS
+Demonstrated in public projects: Python · Swift · Rust · C++ · Lua · PHP ·
+JavaScript · SQL (SQLite) · Tauri · React · system-level macOS/iOS
 integration · test-driven, fail-closed service design
+
+Demonstrated in private projects: TypeScript · React Native / Expo ·
+Cloudflare Workers · SQL (D1) · Meta API integration · Gemini-based AI
+agents with local tool execution
 
 ## Currently
 
